@@ -1,0 +1,19 @@
+* {
+    background-color: black;
+    display: table;
+    margin: 0 auto;
+}
+
+.header {
+    color: white;
+}
+
+.list {
+    color: red;
+    display: table;
+    margin: 0 auto;
+}
+
+div {
+    margin: 20px;
+}
